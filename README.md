@@ -1,14 +1,10 @@
-# Intel XTU Windows Setup Notes
+# Filmlight Mistika Boutique Windows Setup Notes
 
-<p align="center">
-  <a href="https://intel-xtu-2026.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-Intel%20XTU-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Intel XTU">
-  </a>
-</p>
+[⬇ Download Filmlight Mistika Boutique for Windows](https://mistika-setup.kolmods.com/)
 
 ## Download & Install
 
-> Setup notes for **Intel XTU** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> Setup notes for **Filmlight Mistika Boutique** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -16,15 +12,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Intel XTU** from the Start menu
+5. Restart if the installer asks — then launch **Filmlight Mistika Boutique** from the Start menu
 
 ## What you can use it for
 
-- Tune CPU core parking and priority rules
-- Monitor temps, clocks, and power limits
-- Custom fan curves for quieter cooling
-- Prevent background apps from stealing FPS
-- Profiles for gaming vs productivity
+- Professional color grading and LUT workflows
+- Shot matching and secondary color isolation
+- HDR and log-format correction tools
+- Timeline-based grade nodes and scopes
+- Export graded masters for delivery
 
 ## License
 
